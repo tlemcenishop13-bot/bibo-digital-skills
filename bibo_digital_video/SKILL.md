@@ -212,3 +212,41 @@ Source video: https://youtu.be/jneb7eOaZ-E — exact names extracted from the vi
 10. Hallmark: make every video recognisably Bibo — profile logo watermark on top, consistent type/colour signature, faceless, clear Arabic — while backgrounds, nasheed and style rotate.
 11. unslop: remove generic AI filler from scripts and captions; every line names a real pain, a real number or a real next step, with no invented claims.
 12. Impeccable: final polish pass before showing Mohamed — spelling/pronunciation of voice I, frame check (start/middle/end, especially closing), audio balance, rights, caption and Public audience; fix defects before delivery, not after.
+
+## GitHub skills hunt (2026-12-21, Mohamed: thinking, video thinking, avoid errors, save balance)
+Searched GitHub live on 2026-12-21. Ideas adapted in our own words; no external code installed. Before installing any repo: check licence, recent commits, permissions, and scan the skill (Security Audit / skillhawk idea). Star counts are a popularity signal only, not proof.
+
+### Thinking before spending
+- Superpowers method (obra/superpowers, ~342k stars): brainstorm -> written plan -> execute in small steps -> review. For Bibo: one-line goal, storyboard/plan, then generate; never generate first and think later.
+- Sequential thinking (modelcontextprotocol sequential-thinking pattern; arben-adm/mcp-sequential-thinking): break a hard problem into numbered steps, allow revising an earlier step when evidence changes, keep decisions/evidence notes so work can resume without re-reading everything.
+- Context engineering (muratcankoylan/Agent-Skills-for-Context-Engineering, ~18.6k stars; NeoLabHQ/context-engineering-kit): give the agent only the context the step needs, summarise long history into decisions, load detail on demand (progressive disclosure) instead of dumping whole files.
+
+### Avoiding errors
+- Systematic debugging (Superpowers): reproduce first, find root cause, one hypothesis at a time, fix the cause not the symptom; never stack patches blindly. For video: check script -> voice -> frames -> audio -> export settings in that order.
+- Verification before completion (Superpowers): no "done" claim without fresh evidence — frame stills checked, file exists, link opens, audience Public, numbers read back. Report what was verified and what was not.
+- Skill security scan (Berserk-hub150/skillhawk idea): treat every external SKILL.md/script as untrusted until source, licence and permissions are checked; no credentials in files, no unknown code with account access.
+- Small test first (Ponytail + batch rule): render one scene / one client / one message, verify, then run the batch. A failed batch of 10 costs ten times a failed test of 1.
+
+### Saving balance / tokens
+- Compress tool output (RTK / context-mode idea, oratelecom/tokenwar stack): read summaries, counts and diffs first; open full files only when the step needs them. Never re-read a file already in context.
+- Pointer instead of payload (activeing123/mcptoon idea): keep one short index/pointer to skills and assets; load the full skill only for the task at hand.
+- Output discipline (mocasus/paleo idea; caveman/ponytail already adopted): short reports to Mohamed, no filler, cap work to the requested count, stop when the goal is met.
+- Reuse before generating: background library, templates, scripts and approved voice/nasheed first; new generation only for what is missing. Batch scripts, generation and editing in single sessions.
+- Budget check: before heavy work state expected cost and the light alternative; if balance is low, do the light version and say so.
+
+### Video thinking
+- Official Remotion agent skills (remotion-dev/claude-code-plugin): programmatic video with reusable components — one template renders the three daily videos with new hook/background/nasheed.
+- FFmpeg skill contract (kajisho5/ffmpeg-skill, ~18.4k stars): local cut/captions/reframe/loudness/platform exports with a machine-readable contract, no cloud and no API keys — cheaper and repeatable. Adapt the checklist; install only after licence/security check.
+- Shot recipes (Vincentwei1021/video-shotcraft, ~28.3k stars): a card per shot type (hook punch-in, proof split, closing choice) with motion preview and beat sync; pick cards in the storyboard instead of inventing motion each time.
+- HyperFrames (heygen-com/hyperframes): write HTML, render MP4 — key frames designed as stills first (opening/proof/closing), then animated; matches our frame-check rule.
+- Security-graded catalogue (zhuyansen/awesome-claude-video-skills, ~4.1k stars): when hunting video skills, prefer catalogues that grade security, and still verify licence/source ourselves.
+- Transcript-driven cuts (nateherkai/herk-edit-kit idea): cut on the spoken/written line, remove pauses, one visual per sentence; captions proofread by hand against voice I.
+
+### Standing Bibo checklist from this hunt
+1. Plan in one line + storyboard before any generation.
+2. One small test, verify with evidence, then batch.
+3. Reuse library/templates/scripts before spending balance.
+4. Read summaries first; full files only on demand.
+5. Debug root cause in order; never patch-stack.
+6. No external skill/code installed without licence + security check.
+7. "Done" only with fresh proof: frames, file, link, audience, numbers.
