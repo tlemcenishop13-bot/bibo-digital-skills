@@ -198,17 +198,17 @@ Full notes: `~/workspace/bibo-digital/مهارات-متعلمة-انترنت.md`
 - Quality gate before showing Mohamed: first/middle/end frames, audio, rights, Public audience, caption.
 - Reusable editing templates/scripts, changing background, nasheed and hook every time. Publish only with Mohamed's approval.
 
-## 12 open-source video skills (added 2026-12-21, Mohamed: add them all and work with them)
-Source video: https://youtu.be/jneb7eOaZ-E (exact spoken list still unconfirmed; adapted in Bibo's own words, never copied verbatim, licences checked before installing any external code).
-1. Cinematic Video Master: shot size, camera movement, lighting and cinematic language in every prompt; storyboard before generation.
-2. Motion Design Skill (LottieFiles): timing, easing, choreography and emotional intent before animation code.
-3. Nuwa: study how a creator thinks and distil the pattern into a reusable skill; pattern only, no identity copy.
-4. last30days: cross-platform trend research for the last 30 days before a new batch.
-5. Social Media Research: viral hits, comments and competitors analysis; adapt the pattern, never the script.
-6. Scrapling: structured web extraction for research lists; respect site terms and robots, no scraping behind logins.
-7. Remotion: motion videos from code for repeatable templates.
-8. Remotion Skills: invoke Remotion correctly from the agent; deterministic renders.
-9. librosa: analyse nasheed/audio timing to sync cuts; rhythm-free nasheed stays low under voice I.
-10. Openverse: openly licensed images/audio only, licence verified at the original page and archived with source.
-11. Concat: open-source multitrack editor with MCP; local editing option when code editing is not enough.
-12. Acceptance checks and publishing: frame sampling (start/middle/end, closing), character/scene continuity, aspect ratio, cover frame picked separately, caption and Public audience verified before publishing; publish only with Mohamed's approval.
+## 12 skills from the video (added 2026-12-21, Mohamed: add them all and work with them)
+Source video: https://youtu.be/jneb7eOaZ-E — exact names extracted from the video. Adapted to Bibo in our own words, never copied verbatim; check each skill's licence and source before installing any external code, and never install pirated or unlicensed material.
+1. Find Skills: before building a new workflow, search for an existing maintained skill first; reuse a proven pattern instead of reinventing it, then adapt it to Bibo.
+2. Claude-Mem: keep durable memory of decisions, corrections and results (voice I, logo watermark, no boxes, publishing times, what worked) so no rule is relearned or repeated wrongly.
+3. Ponytail: prefer the smallest working solution; one template/script that renders the three daily videos beats a heavy new tool for every video. Cut scope before adding features.
+4. Superpowers: work in disciplined steps — plan, storyboard, generate, edit, verify frames/audio/rights, then publish only with Mohamed's approval. No skipping the verification step.
+5. Matt Pocock Skills: engineering discipline for our generator scripts — small typed modules, tests on render settings (1080×1920, fps, safe area), and clear errors instead of silent bad exports.
+6. Security Audit: before using any external skill, script or asset, check source, licence, permissions and data exposure; no credentials in files, no untrusted code with account access.
+7. Archify: draw the pipeline before building it — script → scenes → voice I → nasheed → edit → frame check → publish → measure — so weak steps are visible before balance is spent.
+8. Hyperframes: treat key frames as designed stills: opening hook frame, proof frame and closing 1/2 + «نموذج» frame must each read clearly alone at phone size.
+9. UI/UX Pro Max: professional layout rules for on-screen text and demo sites — hierarchy, spacing, contrast, safe areas, one highlighted keyword, no boxes behind text.
+10. Hallmark: make every video recognisably Bibo — profile logo watermark on top, consistent type/colour signature, faceless, clear Arabic — while backgrounds, nasheed and style rotate.
+11. unslop: remove generic AI filler from scripts and captions; every line names a real pain, a real number or a real next step, with no invented claims.
+12. Impeccable: final polish pass before showing Mohamed — spelling/pronunciation of voice I, frame check (start/middle/end, especially closing), audio balance, rights, caption and Public audience; fix defects before delivery, not after.
